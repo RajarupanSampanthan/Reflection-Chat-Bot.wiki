@@ -1,3 +1,17 @@
+# Week of Sept 23, 2019
+## all
+- [ ] go thru questions, refine `Oct 3`
+- [ ] choose 20 fundamental values `Oct 3`
+- [ ] come up questions to validate if user find it useful
+- [ ] play with rasa
+- [ ] rasa x for the UI
+## Tim
+## Matt
+## Rupan
+## Shihan
+
+***
+
 # Week of Sept 9, 2019
 ## Unassigned tasks
 - [ ] Project Proposal `Sept 19`
