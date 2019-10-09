@@ -11,6 +11,26 @@
 ## Rupan
 ## Shihan
 
+
+***
+
+# Week of Oct 7, 2019 - Project Proposal
+## Tim
+- [ ] Work breakdown and Gantt chart
+- [ ] Finance Plan
+## Matt
+- [ ] Revise project requirements
+- [ ] Validation and Acceptance Tests
+- [ ] Appendix B
+## Rupan
+- [ ] Background and Motive
+- [ ] Project Goal
+- [ ] Appendix A
+## Shihan
+- [ ] Feasibility Assessment
+- [ ] Possible solutions and Design Alternatives
+
+
 ***
 
 # Week of Sept 23, 2019
