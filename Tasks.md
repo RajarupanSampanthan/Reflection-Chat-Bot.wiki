@@ -1,3 +1,18 @@
+
+# Week of Oct 22, 2019
+## all
+- [ ] go through and refine the questions for the chatbot to use `Oct 3`
+- [ ] choose 20 fundamental values `Oct 3`
+- [ ] come up questions to validate if user find it useful (quantify quality of the tool)
+- [ ] set up & get fimiliar with rasa framework
+- [ ] research into rasa-x for the UI
+## Tim
+## Matt
+## Rupan
+## Shihan
+
+***
+
 # Week of Sept 23, 2019
 ## all
 - [ ] go through and refine the questions for the chatbot to use `Oct 3`
