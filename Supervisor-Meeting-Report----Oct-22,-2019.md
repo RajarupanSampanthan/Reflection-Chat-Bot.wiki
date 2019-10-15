@@ -7,3 +7,14 @@
    * Created questions to quantify the quality of the tool
       * **work on** adding questions for quality
    * **work on** create a software supporting some values using the refined structured questionnaire 
+
+2. Report on progress (Oct 15, 2019)
+   * Shihan - nothing
+      * choose questions for each value (creating sub-trees) 
+      * quality questions for users
+   * Rupan - nothing
+      * figure out how to choose the values - with chatbot framework (simple form)
+   * Matthew - nothing
+      * restructuring and revising s_q
+   * Timothy - looking at "Forms" in rasa to implement the conversation tree
+      * continue to work on that
