@@ -13,7 +13,7 @@
       * choose questions for each value (creating sub-trees) 
       * quality questions for users
    * Rupan - nothing
-      * figure out how to choose the values - with chatbot framework (simple form)
+      * figure out how to ask the user to categorize the importance of value (with options)
    * Matthew - nothing
       * restructuring and revising s_q
    * Timothy - looking at "Forms" in rasa to implement the conversation tree
