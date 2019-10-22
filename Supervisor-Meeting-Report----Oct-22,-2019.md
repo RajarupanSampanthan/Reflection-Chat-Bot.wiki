@@ -18,3 +18,15 @@
       * restructuring and revising s_q
    * Timothy - looking at "Forms" in rasa to implement the conversation tree
       * continue to work on that
+  Report on progress (Oct 22, 2019
+   * Rupan - store 'value' in data structure `Nov5`
+      * ask if the user wants to focus on 
+      * train the model & add user responses 
+   * Matthew - nothing
+      * revise s_q by `Oct 25`
+      * look at some front end framework `Oct 31`
+   * Shihan - did some changes to the s_q & quality questions
+      * continue revising the s_q `Oct 25`
+      * research on front end framework `Oct 31`
+   * Timothy - nothing 
+      * continue with the "forms" in rasa and finish implementing the s_q in rasa `Oct 31`
