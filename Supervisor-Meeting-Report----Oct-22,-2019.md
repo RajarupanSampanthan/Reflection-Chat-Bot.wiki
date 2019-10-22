@@ -18,7 +18,8 @@
       * restructuring and revising s_q
    * Timothy - looking at "Forms" in rasa to implement the conversation tree
       * continue to work on that
-  Report on progress (Oct 22, 2019
+
+3. Report on progress (Oct 22, 2019
    * Rupan - store 'value' in data structure `Nov5`
       * ask if the user wants to focus on 
       * train the model & add user responses 
