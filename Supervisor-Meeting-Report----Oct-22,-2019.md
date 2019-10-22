@@ -23,6 +23,7 @@
    * Rupan - store 'value' in data structure `Nov5`
       * ask if the user wants to focus on 
       * train the model & add user responses 
+      * research ethics form `Oct 29`
    * Matthew - nothing
       * revise s_q by `Oct 25`
       * look at some front end framework `Oct 31`
