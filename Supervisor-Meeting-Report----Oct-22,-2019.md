@@ -24,7 +24,7 @@
       * ask if the user wants to focus on 
       * train the model & add user responses 
       * research ethics form `Oct 29`
-   * Matthew - nothing
+   * Matthew - Made revisions to the structured q & possible way to divide questions based on user responses
       * revise s_q by `Oct 25`
       * look at some front end framework `Oct 31`
    * Shihan - did some changes to the s_q & quality questions
