@@ -34,8 +34,14 @@
       * continue with the "forms" in rasa and finish implementing the s_q in rasa `Oct 31`
 
 4. Report on progress (Nov 1, 2019)
-   * Rupan
-   * Matthew
+   * Rupan - did not get anything done
+      * add training to the chatbot 
+      * Ask the user to prioritize given a list of values
+      * go in order of priority 
+   * Matthew - made few changes to s_q
+      * feel better, adding examples to questions.
+      * two question streams - goal, no goal (dev a goal), the division reduces the number of the questions. 
+      * looking at the front end, set up python - React communication
    * Shihan
    * Timothy - worked on using "forms" to implement the structured questionnaires on rasa. 
       * continue to implement the rest of the convo tree and add training data for the chatbot.
@@ -48,3 +54,8 @@
    * put the two new features together so the chatbot would ask the user to prioritize their values and do the structured questionnaire. 
    * complete research ethic form.
    * plan on how to collect the data (survey with questions on s_q)
+   * look at possibilities in linking python backend to React frontend.
+
+7. Other
+   * from admin, users might not always know what their values are, questions to figure that out.
+   * access to psychologist/psychology profs 
