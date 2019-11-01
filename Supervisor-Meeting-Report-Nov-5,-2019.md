@@ -1,12 +1,12 @@
 1. Last meeting (Oct 8, 2019)
    * Presented the structured questionnaires and our comments after trying it
-      * **work on** shrinking the number of questions 
-      * **work on** creating sub-trees for different value types
-      * **work on** refining further the questions, some questions are too difficult to answer
+      * **TODO** shrinking the number of questions 
+      * **TODO** creating sub-trees for different value types
+      * **TODO** refining further the questions, some questions are too difficult to answer
    * Selected ~20 values to be supported by the chatbot with the target group being the students
    * Created questions to quantify the quality of the tool
-      * **work on** adding questions for quality
-   * **work on** create a software supporting some values using the refined structured questionnaire 
+      * **TODO** adding questions for quality
+   * **TODO** create a software supporting some values using the refined structured questionnaire 
 
 2. Report on progress (Oct 15, 2019)
    * Shihan - nothing
@@ -32,3 +32,19 @@
       * research on front end framework `Oct 31`
    * Timothy - nothing 
       * continue with the "forms" in rasa and finish implementing the s_q in rasa `Oct 31`
+
+4. Report on progress (Nov 1, 2019)
+   * Rupan
+   * Matthew
+   * Shihan
+   * Timothy - worked on using "forms" to implement the structured questionnaires on rasa. 
+      * continue to implement the rest of the convo tree and add training data for the chatbot.
+
+5. Project proposal:
+   * System-level overview.
+   * function/constraints reqs
+
+6. Plan for the next two weeks:
+   * put the two new features together so the chatbot would ask the user to prioritize their values and do the structured questionnaire. 
+   * complete research ethic form.
+   * plan on how to collect the data (survey with questions on s_q)
