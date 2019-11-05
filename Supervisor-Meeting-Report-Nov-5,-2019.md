@@ -11,7 +11,7 @@
 2. Report on Progress:
    * Shihan - Revised the structured questionnaire, added questions to ask users on the quality of the tool. Started research on the frontend UI.
    * Matthew - Restructured the structured questionnaire, divided conversation tree based on whether the user has a goal towards the chosen value. Researched on the possible frameworks to implement the UI. 
-   * Rupan - Implemented features for users to prioritize the importance of different values.  
+   * Rupan - Implemented loop to get user's values and stores values for later use. Did not implement the value ordering feature  
    * Timothy - Using "forms" on the rasa framework to implement the structured questionnaire on rasa and added training data for the chatbot. 
 
 3. Project proposal:
