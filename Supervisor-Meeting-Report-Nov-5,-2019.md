@@ -19,7 +19,7 @@
    * Function/constraints requirements 
 
 4. Plan for the next two weeks:
-   * Integrate an MVP (minimum viable product).
+   * Integrate an MVP (minimum viable product) - highest priority.
    * Merge the two new features together so the chatbot would ask the user to prioritize their values and do the structured questionnaire. 
    * Complete research ethic form.
    * Plan on how to collect the data (survey with questions on s_q)
