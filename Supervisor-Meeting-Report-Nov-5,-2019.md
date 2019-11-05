@@ -22,7 +22,8 @@
    * Merge the two new features together so the chatbot would ask the user to prioritize their values and do the structured questionnaire. 
    * Complete research ethic form.
    * Plan on how to collect the data (survey with questions on s_q)
-   * Look at possibilities in linking python backend to React frontend.
+   * Look at possibilities in linking python backend to React frontend and implement connection between backend and frontend
+   * Create sub-trees for different value types
 
 5. Other:
    * From admin - users might not always know what their values are, questions to figure that out.
