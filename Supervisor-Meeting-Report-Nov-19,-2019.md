@@ -6,7 +6,7 @@
      * not looking at ASCII text and compare
      * Take words and change to a vector of numbers
      * Two words with similar meanings have similar numbers (close vectors)
-* Industrial engineering prof (possible resource for improving questions) -> Don't worry about improving q's as much -> just base it on ML textbook
+* Industrial engineering prof (possible resource for improving questions) -> Don't worry about improving q's as much -> just base it on MI textbook
 * **TODO** get a working MVP
 
 2. Progress report
