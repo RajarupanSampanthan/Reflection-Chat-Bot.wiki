@@ -12,6 +12,7 @@
 2. Progress report
    * Tim and Rupan met up to discuss merging the backend
    * Tim - merged everything we have worked on to master branch. 
+   * Matthew - set up the frontend, rest API. 
 
 3. MVP 
    * UI (text box, display of convo, chat room) 
@@ -22,8 +23,9 @@
 Rupan - ethics form `Nov 7`
 
 4. next steps
-   * Matthew - develop UI `Nov 11`
+   * Matthew - develop UI `Nov 17`
    * Tim and Rupan - rasa backend `Nov 11`
    * Tim - clean up config files (stories.md), add validate feature in forms. Update structure questionnaire `Nov 15`
-   * Shihan - integration of frontend and backend. `Nov 19`
+   * Shihan - integration of frontend and backend. `Nov 19` 
+   * Rupan - ethics form `Nov 19`
 
