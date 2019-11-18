@@ -28,4 +28,5 @@ Rupan - ethics form `Nov 7`
    * Tim - clean up config files (stories.md), add validate feature in forms. Update structure questionnaire `Nov 15`
    * Shihan - integration of frontend and backend. `Nov 19` 
    * Rupan - ethics form `Nov 19`
+   * All - Divide up work for final proposal.
 
