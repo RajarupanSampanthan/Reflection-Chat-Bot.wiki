@@ -12,7 +12,7 @@
 2. Progress report
    * Tim and Rupan met up to discuss merging the backend
    * Tim - merged everything we have worked on to master branch. 
-   * Matthew - set up the frontend, rest API. 
+   * Matthew - set up the front end rest API using django. Implemented basic front end user can use to send messages. 
 
 3. MVP 
    * UI (text box, display of convo, chat room) 
@@ -23,7 +23,7 @@
 Rupan - ethics form `Nov 7`
 
 4. next steps
-   * Matthew - develop UI `Nov 17`
+   * Matthew - Integrate back end chatbot (rasa) with front end ui.
    * Tim and Rupan - rasa backend `Nov 11`
    * Tim - clean up config files (stories.md), add validate feature in forms. Update structure questionnaire `Nov 15`
    * Shihan - integration of frontend and backend. `Nov 19` 
