@@ -26,3 +26,8 @@ During the meeting, a person should be taking note down on a wiki page.
 2.	Difficulties you need help with
 3.	Discussion for the next steps & everyone’s plan until the next meeting
 4.	Other things to bring up
+
+### Group Work Session
+Meet weekly for 2-3 hours to work on the project. This will ensure weekly progress. 
+
+Meeting time: Saturday 4-6 pm.
