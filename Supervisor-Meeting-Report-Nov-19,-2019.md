@@ -17,6 +17,11 @@
    * Shihan - updated questionnaires, add value specific questions & questions help identify important values. 
      Start looking at Django.
    
+3. MVP 
+   * UI (text box, display of convo, chat room) 	
+   * rasa backend - decent convo tree implemented 	
+   * one-time conversation	
+   * integration of UI and rasa backend
 
 4. next steps
    * Matthew - Integrate back end chatbot (rasa) with front end ui. Enhance UI with selection tool for choosing values (click on cards instead of typing value)
