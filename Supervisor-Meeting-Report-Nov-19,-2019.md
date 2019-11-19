@@ -13,6 +13,7 @@
       * Storing the user's values into a dictionary data structure.
       * Meat of the conversation (asking for behaviours and goals/plans) and storing the input.
    * Matthew - set up the front end rest API using Django. Implemented basic front end users can use to send messages. 
+   * Rupan - Worked on the Ethics form. 
 
 3. MVP 
    * UI (text box, display of convo, chat room) 
