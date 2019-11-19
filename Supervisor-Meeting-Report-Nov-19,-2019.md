@@ -9,7 +9,7 @@
 * **TODO** get a working MVP
 
 2. Progress report
-   * Tim - merged backend features done by Rupan and myself into one git branch (the master branch).
+   * Tim - merged backend functions done by Rupan and myself into one git branch (the master branch).
       * Storing the user's values into a dictionary data structure.
       * Meat of the conversation (asking for behaviours and goals/plans) and storing the input.
    * Matthew - set up the front end rest API using Django. Implemented basic front end users can use to send messages. 
