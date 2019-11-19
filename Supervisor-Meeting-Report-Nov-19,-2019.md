@@ -23,7 +23,7 @@
 
 4. next steps
    * Matthew - Integrate back end chatbot (rasa) with front end ui.
-   * Tim - clean up config files (stories.md), add validate feature in forms. Update structure questionnaire
+   * Tim - clean up config files (stories.md), add validate features. Update backend to include quantitative/qualitative questions at the end. 
    * Shihan - integration of frontend and backend. `Nov 19` 
    * Rupan - ethics form `Nov 19`
    * All - Divide up work for final proposal.
