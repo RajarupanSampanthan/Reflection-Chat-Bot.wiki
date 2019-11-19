@@ -19,7 +19,7 @@
    
 
 4. next steps
-   * Matthew - Integrate back end chatbot (rasa) with front end ui.
+   * Matthew - Integrate back end chatbot (rasa) with front end ui. Enhance UI with selection tool for choosing values (click on cards instead of typing value)
    * Tim - clean up config files (stories.md), add validate features. Update backend to include quantitative/qualitative questions at the end. 
    * Shihan - integration of frontend and backend. `Nov 19` 
    * Rupan - ethics form `Nov 19`
