@@ -14,12 +14,9 @@
       * Meat of the conversation (asking for behaviours and goals/plans) and storing the input.
    * Matthew - set up the front end rest API using Django. Implemented basic front end users can use to send messages. 
    * Rupan - Worked on the Ethics form. 
-
-3. MVP 
-   * UI (text box, display of convo, chat room) 
-   * rasa backend - decent convo tree implemented 
-   * one-time conversation
-   * integration of UI and rasa backend
+   * Shihan - updated questionnaires, add value specific questions & questions help identify important values. 
+     Start looking at Django.
+   
 
 4. next steps
    * Matthew - Integrate back end chatbot (rasa) with front end ui.
