@@ -13,7 +13,7 @@
       * Storing the user's values into a dictionary data structure.
       * Meat of the conversation (asking for behaviours and goals/plans) and storing the input.
    * Matthew - set up the front end rest API using Django. Implemented basic front end users can use to send messages. 
-   * Rupan - Worked on the Ethics form. 
+   * Rupan - Worked on the Ethics form. [link to ethics form](https://github.com/DragonMural/Reflection-Chat-Bot/blob/master/.documents/ethicsForm.doc.pdf)
    * Shihan - updated questionnaires, add value specific questions & questions help identify important values. 
      Start looking at Django.
    
