@@ -1,6 +1,6 @@
 1. From the last meeting: 
    - A demo of what was currently working
-   - Submitted the project proposal for review - any suggestions regarding this? Specifically around the use of ML in the project (do you feel these additions are realistic and valuable to the final goal?)
+   - Submitted the project proposal for review - any suggestions regarding this? Specifically around the use of ML in the project (do you feel these additions are realistic and valuable to the final goal?) (We proposed implementing sentiment analysis to interpret positive/negative emotions in the responses and using ML to identify the key points of the users response to construct unique responses to the users input)
 
 
 2. Progress Report:
