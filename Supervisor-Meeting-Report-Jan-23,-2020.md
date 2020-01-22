@@ -1,7 +1,18 @@
-Matt
+1. From the last meeting: 
+   - A demo of ui on firebase
+   - Added error handlers in the chatbot structure
 
-Rupan
 
-Tim
+2. Progress Report:
+- Worked on the presentation and team/individual progress reports last week so didn't get as far as we originally set out to do
+   - Tim: 
+   - Matt: Major updates to UI to enhance aesthetics and user experience. Made larger input field and added styling to user and chatbot messages to make it look more like a text conversation. Added loading effect while ui fetches responses from chatbot server. Autoscroll to bottom of text field. Created icons for chatbot and user -> need to include url?
+   - Rupan: 
+   - Shihan: 
 
-Shihan
+3. Next steps:
+   - Testing the bot ourselves and working out any bugs
+   - Implement card value selection and store conversations for training / analysis (or email conversations to ourselves)
+   - Implement revisions to structured questionnaire
+
+ 
