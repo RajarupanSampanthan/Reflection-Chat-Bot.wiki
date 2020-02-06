@@ -6,8 +6,7 @@
    - Tim: In the progress of implementing the "per activity reflection" section. Questions for the section is decided. (closed questions to extract key information and open questions to evoke user to reflect). 
    - Rupan: No update from last meeting.
    - Matthew: Implemented initial version of card value selection UI. Implemented email functionality to send transcript of user's interaction with the chatbot.
-   - Shihan:
-
+   - Shihan: rasa encountered error after a system update, trying to fix it
 3. Next steps:
    - Tim will finish the implementation of the conversation up to qualitative/quantitative questions
    - Shihan will finish the implementation of quan/qual questions
