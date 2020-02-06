@@ -4,7 +4,7 @@
 
 2. Progress update:
    - Tim: In the progress of implementing the "per activity reflection" section. Questions for the section is decided. (closed questions to extract key information and open questions to evoke user to reflect). 
-   - Rupan:
+   - Rupan: No update from last meeting.
    - Matthew: Implemented initial version of card value selection UI. Implemented email functionality to send transcript of user's interaction with the chatbot.
    - Shihan:
 
