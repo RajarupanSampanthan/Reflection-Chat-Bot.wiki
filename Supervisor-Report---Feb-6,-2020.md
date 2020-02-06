@@ -5,7 +5,7 @@
 2. Progress update:
    - Tim: 
    - Rupan:
-   - Matthew:
+   - Matthew: Implemented initial version of card value selection UI. Implemented email functionality to send transcript of user's interaction with the chatbot.
    - Shihan:
 
 3. Next steps:
