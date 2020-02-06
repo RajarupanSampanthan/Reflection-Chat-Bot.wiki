@@ -3,6 +3,7 @@
    - demo of what's so far
 
 2. Progress update:
+The team also prepared the second round of presentation. 
    - Tim: In the progress of implementing the "per activity reflection" section. Questions for the section is decided. (closed questions to extract key information and open questions to evoke user to reflect). 
    - Rupan: No update from last meeting.
    - Matthew: Implemented initial version of card value selection UI. Implemented email functionality to send transcript of user's interaction with the chatbot.
