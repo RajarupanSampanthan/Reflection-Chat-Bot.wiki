@@ -11,5 +11,5 @@
 3. Next steps:
    - Tim will finish the implementation of the conversation up to qualitative/quantitative questions
    - Shihan will finish the implementation of quan/qual questions
-   - Matthew finalize "card selection UI" and fix up the consent form. (make it looks pretty)
+   - Matthew finalize "card selection UI" and fix up the consent form. (make it looks pretty) Also try to host rasa on a web server (AWS?)
    - Rupan will submit the finalized Ethics form and help with the backend. 
