@@ -3,14 +3,13 @@
    - demo of what's so far
 
 2. Progress update:
-   - Tim: 
+   - Tim: In the progress of implementing the "per activity reflection" section. Questions for the section is decided. (closed questions to extract key information and open questions to evoke user to reflect). 
    - Rupan:
    - Matthew: Implemented initial version of card value selection UI. Implemented email functionality to send transcript of user's interaction with the chatbot.
    - Shihan:
 
 3. Next steps:
    - Tim will finish the implementation of the conversation up to qualitative/quantitative questions
-   - Team will have a technical meeting for using rasa
    - Shihan will finish the implementation of quan/qual questions
    - Matthew finalize "card selection UI" and fix up the consent form. (make it looks pretty)
    - Rupan will submit the finalized Ethics form and help with the backend. 
