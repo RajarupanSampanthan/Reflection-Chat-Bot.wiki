@@ -11,3 +11,6 @@ Shihan:
 
 * Finish implementing quantitative questions by Next Thursday 
 * Find ways to generate excel sheet of user info
+
+Rupan:
+* Ethics Form by next Thursday
