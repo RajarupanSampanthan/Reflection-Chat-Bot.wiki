@@ -8,5 +8,6 @@ Matt:
 - Create "home" page for the chatbot which gives info about the project. TBD
 
 Shihan:
--Finish implementing quantitative questions by Next Thursday 
--Find ways to generate excel sheet of user info
+
+* Finish implementing quantitative questions by Next Thursday 
+* Find ways to generate excel sheet of user info
