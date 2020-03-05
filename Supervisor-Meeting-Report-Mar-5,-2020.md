@@ -3,15 +3,19 @@
    - Implemented a card value selection UI and email function to send transcript of conversation to ourselves
 
 2. Progress update:
-Matt - have the aws server up (cost at $0.40/hour) but still need to setup ssl on it. (is there a way around this?)
+Matt: 
+     - have the aws server up (cost at $0.40/hour) but still need to setup ssl on it. (is there a way around this?)
      - Working on implementing a landing page for the chatbot
 
-Tim  - implemented the activity-specific questions and first half of the general questions
+Tim:  
+     - implemented the activity-specific questions and first half of the general questions
      - board for bugs: https://github.com/DragonMural/Reflection-Chat-Bot/projects/1
 
-Rupan - update ethics form
+Rupan: 
+     - update ethics form
 
-Shihan - working on implementing qualitative quantitiative user feedback questionnaire 
+Shihan: 
+     - working on implementing qualitative quantitiative user feedback questionnaire 
 
 3. Next steps:
 Matt:
@@ -23,5 +27,6 @@ Rupan:
       - next step: help with testing (help with coding if needed)
 Shihan:
       - next step: update and finish q/q questions and testing
-Team - find at least 10 people (per person) to try the chatbot and get their feedback.
+Team: 
+      - find at least 10 people (per person) to try the chatbot and get their feedback.
 
