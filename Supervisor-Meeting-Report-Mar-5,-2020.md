@@ -19,7 +19,7 @@
    - next step: adding a home page for stating the purpose of chatbot
    - next step: remove aws server hack (setup ssl and allow running rasa servers on startup in the event of server restart)
 - Tim:
-   - next step: will continue the general questions and fixing bugs
+   - next step: will continue the general questions (planning stage of the conversation) and fixing bugs
 - Rupan:
    - next step: help with testing (help with coding if needed)
 - Shihan:
