@@ -3,6 +3,7 @@
    - Implemented a card value selection UI and email function to send transcript of conversation to ourselves
 
 2. Progress update:
+
 Matt: 
      - have the aws server up (cost at $0.40/hour) but still need to setup ssl on it. (is there a way around this?)
      - Working on implementing a landing page for the chatbot
