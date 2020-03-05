@@ -19,15 +19,20 @@ Shihan:
      - working on implementing qualitative quantitiative user feedback questionnaire 
 
 3. Next steps:
+
 Matt:
       - next step: adding a home page for stating the purpose of chatbot
       - next step: remove aws server hack (setup ssl and allow running rasa servers on startup in the event of server restart)
+
 Tim:
       - next step: will continue the general questions and fixing bugs
+
 Rupan:
       - next step: help with testing (help with coding if needed)
+
 Shihan:
       - next step: update and finish q/q questions and testing
+
 Team: 
       - find at least 10 people (per person) to try the chatbot and get their feedback.
 
