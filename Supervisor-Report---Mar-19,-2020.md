@@ -17,7 +17,12 @@ Progress Update:
 - Rupan :
     - Ethics Form is accepted
     - Will work on bug testing and recruiting people 
-  
+
+- Shihan：
+   - Debugging quantitive questions
+   - Final report 
+   - Will help on big testing and recruiting people
+
 Next Steps:
 - primarily working on final report
 - More testing and bug fixes
