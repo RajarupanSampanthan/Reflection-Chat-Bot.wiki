@@ -16,6 +16,11 @@ Progress Update:
    - Working on testing and verification for final report.
 
 
+Next Steps:
+- primarily working on final report
+- More testing and bug fixes
+- Gathering more feedback from users
 
 General Questions:
 - is there anything you are specifically looking for in the final report? Anything that you want to make sure that we have in it?
+- Anything for final demo/presentation?
