@@ -14,8 +14,9 @@ Progress Update:
    - Tested it on users and got feedback
    - Testing of the application
    - Working on testing and verification for final report.
-
-
+- Rupan :
+    - Ethics Form is accepted
+    - Will work on bug testing and recruiting people   
 Next Steps:
 - primarily working on final report
 - More testing and bug fixes
